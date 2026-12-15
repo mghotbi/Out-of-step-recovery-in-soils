@@ -9,8 +9,7 @@
 [![Data licenses](https://img.shields.io/badge/Data-Source%20licenses-lightgrey?style=flat-square)](#source-data-and-reuse)
 
 
-Code and data for the Perspective "Hidden redox legacies in apparently recovered soils" by M. Ghotbi, B. C. Kolody, M. Ghotbi, E. Holtgrewe-Stukenbrock and M. F. Breed  (submitted to *Nature Communications*, manuscript NCOMMS-26-099131).
-
+Code and data for the Perspective "Hidden redox legacies in apparently recovered soils" by M. Ghotbi, B. C. Kolody, M. Ghotbi, E. Holtgrewe-Stukenbrock and M. F. Breed.
 The Perspective introduces out-of-step recovery: bulk conditions (moisture, temperature, pH, O₂, Eₕ) can return while the internal state that sustains a function, its capacity (electron reserve), connectivity (access to it) and kinetics (reaction rates), recovers on different timescales from bulk conditions or among its components. Three limiting calculations (equations (1)–(3), main Box 1) show the consequences, and a predictive test (Fig. 6) asks whether measuring that state improves prediction. This repository contains only what is needed to reproduce the figures and quoted numbers; it is not a general modelling package.
 
 This release (v1.0, 28 November 2026) corresponds to the submitted manuscript and is archived on Zenodo: https://doi.org/10.5281/zenodo.24583033 (cited in the Data and Code availability statements).
