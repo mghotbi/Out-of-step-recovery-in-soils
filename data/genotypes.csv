@@ -1,0 +1,11 @@
+genotype,accession,name,taxon,class,domestication_rank,source
+G1,Ames 21809,I.A. 29,Zea mays ssp. parviglumis,Wild progenitor,0,USDA NPGS
+G2,Ames 21789,I.A. 8,Zea mays ssp. parviglumis,Wild progenitor,0,USDA NPGS
+G3,PI 615697,Iltis 30919,Zea nicaraguensis,Wild relative,1,USDA NPGS
+G4,PI 566673,Maicillo,Zea mays ssp. mexicana,Wild relative,1,USDA NPGS
+G5,PI 484099,Michoacán 351,Zea mays ssp. mays,Mexican landrace,2,USDA NPGS
+G6,PI 218175,Moencopi Pueblo,Zea mays ssp. mays,American landrace,3,USDA NPGS
+G7,PI 414182,A Native Texas Dent,Zea mays ssp. mays,American landrace,3,USDA NPGS
+G8,Ames 30533,MR19 (Santo Domingo),Zea mays ssp. mays,Inbred landrace,4,USDA NPGS
+G9,PI 601321,PHJ40,Zea mays ssp. mays,Modern inbred,5,USDA NPGS
+G10,DKC68-24,DKC68-24,Zea mays ssp. mays,Conventional hybrid,6,Bayer (DEKALB)

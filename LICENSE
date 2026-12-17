@@ -1,24 +1,13 @@
-MIT License
+Copyright (c) 2025-2026 Mitra Ghotbi. All rights reserved.
 
-Copyright (c) 2026 Mitra Ghotbi, Bethany C. Kolody, Marjan Ghotbi, Jack A. Gilbert and Eva Holtgrewe-Stukenbrock
+The data, code and figures in this repository are made available so that the
+results presented here can be inspected and reproduced. You may view, download
+and run the material for that purpose.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Any other use, including redistribution, modification, publication of the data
+or figures, or reuse in other work, requires prior written permission from the
+author.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Figure 1 was created in BioRender (Ghotbi, M. (2026) https://BioRender.com/6ks0ppz).
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-The data extracts in data/primary_source_workbooks/ are third-party data and are not covered by this licence;
-they remain subject to the licences of the original publications listed in README.md.
+Contact: Mitra Ghotbi, Kiel University, Germany (ORCID 0000-0001-9185-9993).
