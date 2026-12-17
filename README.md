@@ -2,8 +2,7 @@
 
 <p align="center">
   <b>Flooding, domestication and the redox system of the maize rhizosphere</b><br>
-  Soil redox chemistry, leaf chlorophyll and rhizosphere microbiome of ten <i>Zea</i> genotypes, from wild teosinte to a modern hybrid
-</p>
+   
 
 <p align="center">
   <img alt="R" src="https://img.shields.io/badge/R-%E2%89%A5%204.3-1F5A4E">
